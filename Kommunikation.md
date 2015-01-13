@@ -7,7 +7,9 @@ Alle darauf folgenden Parameter sind Werte die zu diesem Befehl gehören.
 Ein Befehl kann beliebig viele Parameter mitbringen.
 
 Beispiel:
-P1|P2|P3|..
+01|50
+
+01 steht Beispielsweise für "Beschleunigen" mit dem Parameter 50 für die Stärke der Beschleunigung. Diese kann in diesem Fall als 50% von dem Zielsystem interpretiert werden.
 
 ### Liste der Befehle:
 
